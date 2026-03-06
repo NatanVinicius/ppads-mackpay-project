@@ -1,1 +1,1 @@
-# MackPay - Sistema de Integração de Pagamentos com Múltiplos Métodos
+# MackPay - Sistema de Integração de Pagamentos
